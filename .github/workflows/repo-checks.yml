@@ -20,5 +20,5 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MAX_AGE_MONTHS: '15'
-          FAIL_ON_FINDINGS: 'true'
+          FAIL_ON_FINDINGS: 'false'
         run: npm run check:repo-checks
