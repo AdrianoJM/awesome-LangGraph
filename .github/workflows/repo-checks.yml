@@ -1,10 +1,7 @@
 name: Repo Checks
 
 on:
-  schedule:
-    - cron: '0 9 1 * *'
   workflow_dispatch:
-
 jobs:
   repo-checks:
     runs-on: ubuntu-latest
